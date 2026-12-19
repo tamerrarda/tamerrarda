@@ -13,6 +13,7 @@ running     the community at ytu blockchain
 <a href="https://github.com/tamerrarda/Lumora">lumora</a>        stellar   stablecoin payroll that streams by the second
 <a href="https://github.com/tamerrarda/rigel">rigel</a>         near      covered call vault, bids arrive via near intents
 <a href="https://github.com/tamerrarda/Vadum">vadum</a>         solana    offline stablecoin payments, settled on reconnect
+...           more in my <a href="https://github.com/tamerrarda?tab=repositories">repositories</a>
 
 <b>tamerrarda@github</b>:~$ cat stack.json
 {
